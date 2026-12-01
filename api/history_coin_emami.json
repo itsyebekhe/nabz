@@ -3,14 +3,14 @@
   "title": "سکه تمام امامی",
   "unit": "تومان",
   "timezone": "Asia/Tehran",
-  "updated_at": "2026-11-30 15:08:48",
-  "total_records": 1220,
+  "updated_at": "2026-12-01 03:52:03",
+  "total_records": 1221,
   "latest": {
-    "timestamp": 1796038728,
-    "date": "2026-11-30",
-    "price": 265000000,
-    "price_toman": 265000000,
-    "price_irr": 2650000000
+    "timestamp": 1796084523,
+    "date": "2026-12-01",
+    "price": 264000000,
+    "price_toman": 264000000,
+    "price_irr": 2640000000
   },
   "history": [
     {
@@ -10880,6 +10880,13 @@
       "price": 265000000,
       "price_toman": 265000000,
       "price_irr": 2650000000
+    },
+    {
+      "timestamp": 1796084523,
+      "date": "2026-12-01",
+      "price": 264000000,
+      "price_toman": 264000000,
+      "price_irr": 2640000000
     }
   ]
 }
