@@ -3,10 +3,10 @@
   "title": "سکه گرمی",
   "unit": "تومان",
   "timezone": "Asia/Tehran",
-  "updated_at": "2026-12-05 03:45:20",
+  "updated_at": "2026-12-05 11:29:01",
   "total_records": 1261,
   "latest": {
-    "timestamp": 1796429720,
+    "timestamp": 1796457541,
     "date": "2026-12-05",
     "price": 38000000,
     "price_toman": 38000000,
@@ -11234,7 +11234,7 @@
       "price_irr": 380000000
     },
     {
-      "timestamp": 1796429720,
+      "timestamp": 1796457541,
       "date": "2026-12-05",
       "price": 38000000,
       "price_toman": 38000000,
