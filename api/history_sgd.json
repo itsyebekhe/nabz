@@ -3,14 +3,14 @@
   "title": "دلار سنگاپور",
   "unit": "تومان",
   "timezone": "Asia/Tehran",
-  "updated_at": "2026-12-11 07:19:34",
+  "updated_at": "2026-12-11 23:43:14",
   "total_records": 1238,
   "latest": {
-    "timestamp": 1796960974,
+    "timestamp": 1797019994,
     "date": "2026-12-11",
-    "price": 226380,
-    "price_toman": 226380,
-    "price_irr": 2263800
+    "price": 224820,
+    "price_toman": 224820,
+    "price_irr": 2248200
   },
   "history": [
     {
@@ -8673,11 +8673,11 @@
       "price_irr": 2276200
     },
     {
-      "timestamp": 1796960974,
+      "timestamp": 1797019994,
       "date": "2026-12-11",
-      "price": 226380,
-      "price_toman": 226380,
-      "price_irr": 2263800
+      "price": 224820,
+      "price_toman": 224820,
+      "price_irr": 2248200
     }
   ]
 }
