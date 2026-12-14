@@ -3,14 +3,14 @@
   "title": "کرون نروژ",
   "unit": "تومان",
   "timezone": "Asia/Tehran",
-  "updated_at": "2026-12-13 19:40:09",
-  "total_records": 1240,
+  "updated_at": "2026-12-14 09:56:01",
+  "total_records": 1241,
   "latest": {
-    "timestamp": 1797178209,
-    "date": "2026-12-13",
-    "price": 29460,
-    "price_toman": 29460,
-    "price_irr": 294600
+    "timestamp": 1797229561,
+    "date": "2026-12-14",
+    "price": 29340,
+    "price_toman": 29340,
+    "price_irr": 293400
   },
   "history": [
     {
@@ -8692,6 +8692,13 @@
       "price": 29460,
       "price_toman": 29460,
       "price_irr": 294600
+    },
+    {
+      "timestamp": 1797229561,
+      "date": "2026-12-14",
+      "price": 29340,
+      "price_toman": 29340,
+      "price_irr": 293400
     }
   ]
 }
