@@ -3,14 +3,14 @@
   "title": "سامانی تاجیکستان",
   "unit": "تومان",
   "timezone": "Asia/Tehran",
-  "updated_at": "2026-12-18 05:19:28",
+  "updated_at": "2026-12-18 10:52:49",
   "total_records": 1245,
   "latest": {
-    "timestamp": 1797558568,
+    "timestamp": 1797578569,
     "date": "2026-12-18",
-    "price": 31160,
-    "price_toman": 31160,
-    "price_irr": 311600
+    "price": 31360,
+    "price_toman": 31360,
+    "price_irr": 313600
   },
   "history": [
     {
@@ -8722,11 +8722,11 @@
       "price_irr": 311600
     },
     {
-      "timestamp": 1797558568,
+      "timestamp": 1797578569,
       "date": "2026-12-18",
-      "price": 31160,
-      "price_toman": 31160,
-      "price_irr": 311600
+      "price": 31360,
+      "price_toman": 31360,
+      "price_irr": 313600
     }
   ]
 }

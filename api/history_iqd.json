@@ -3,10 +3,10 @@
   "title": "۱۰۰ دینار عراق",
   "unit": "تومان",
   "timezone": "Asia/Tehran",
-  "updated_at": "2026-12-18 05:19:27",
+  "updated_at": "2026-12-18 10:52:48",
   "total_records": 1245,
   "latest": {
-    "timestamp": 1797558567,
+    "timestamp": 1797578568,
     "date": "2026-12-18",
     "price": 172,
     "price_toman": 172,
@@ -8722,7 +8722,7 @@
       "price_irr": 1720
     },
     {
-      "timestamp": 1797558567,
+      "timestamp": 1797578568,
       "date": "2026-12-18",
       "price": 172,
       "price_toman": 172,
