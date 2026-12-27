@@ -3,14 +3,14 @@
   "title": "روپیه پاکستان",
   "unit": "تومان",
   "timezone": "Asia/Tehran",
-  "updated_at": "2026-12-27 22:44:33",
-  "total_records": 1254,
+  "updated_at": "2026-12-28 02:25:45",
+  "total_records": 1255,
   "latest": {
-    "timestamp": 1798398873,
-    "date": "2026-12-27",
-    "price": 1037,
-    "price_toman": 1037,
-    "price_irr": 10370
+    "timestamp": 1798412145,
+    "date": "2026-12-28",
+    "price": 1038,
+    "price_toman": 1038,
+    "price_irr": 10380
   },
   "history": [
     {
@@ -8790,6 +8790,13 @@
       "price": 1037,
       "price_toman": 1037,
       "price_irr": 10370
+    },
+    {
+      "timestamp": 1798412145,
+      "date": "2026-12-28",
+      "price": 1038,
+      "price_toman": 1038,
+      "price_irr": 10380
     }
   ]
 }
