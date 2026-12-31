@@ -3,14 +3,14 @@
   "title": "۱۰۰ درام ارمنستان",
   "unit": "تومان",
   "timezone": "Asia/Tehran",
-  "updated_at": "2026-12-31 05:12:16",
+  "updated_at": "2026-12-31 12:06:57",
   "total_records": 1258,
   "latest": {
-    "timestamp": 1798681336,
+    "timestamp": 1798706217,
     "date": "2026-12-31",
-    "price": 829,
-    "price_toman": 829,
-    "price_irr": 8290
+    "price": 842,
+    "price_toman": 842,
+    "price_irr": 8420
   },
   "history": [
     {
@@ -8813,11 +8813,11 @@
       "price_irr": 8260
     },
     {
-      "timestamp": 1798681336,
+      "timestamp": 1798706217,
       "date": "2026-12-31",
-      "price": 829,
-      "price_toman": 829,
-      "price_irr": 8290
+      "price": 842,
+      "price_toman": 842,
+      "price_irr": 8420
     }
   ]
 }
